@@ -12,7 +12,7 @@
   <a href="https://ayna-brown.vercel.app/app/"><b>Live demo</b></a> ·
   <a href="https://ayna-brown.vercel.app/">Landing page</a> ·
   <a href="https://ayna-brown.vercel.app/app/?autoplay">One-take replay</a> ·
-  Video (3 min): <i>coming November 3</i>
+  <a href="https://youtu.be/W1b4cX07uDs"><b>Demo video (3 min)</b></a>
 </p>
 
 ![Before → imagined after → robots in the twin → receipt](docs/images/loop.jpg)
